@@ -25,3 +25,4 @@ python -c "from src.checker import check_file; check_file('src/sample.py')"
 ## Run Tests
 
 python -m unittest discover -s tests -v
+Pre-commit hook is configured to run tests automatically
