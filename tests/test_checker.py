@@ -17,7 +17,9 @@ class TestCodeChecker(unittest.TestCase):
     def test_invalid_code(self):
         result = check_file("src/invalid_sample.py")
         self.assertFalse(result)
-
+    def test_missing_file(self):
+        result = check_file("src/not_found.py")
+        self.assertFalse(result)
 
 if __name__ == "__main__":
     unittest.main()
